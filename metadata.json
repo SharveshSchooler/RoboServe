@@ -1,0 +1,6 @@
+{
+  "name": "RoboServe 3D: Autonomous Bistro Simulator",
+  "description": "A 3D physics-driven restaurant service game featuring your custom multi-function wheeled robot with an articulated orange servo arm, mop module, and dual serving trays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
